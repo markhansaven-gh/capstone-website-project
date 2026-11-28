@@ -2,22 +2,12 @@
 
 ## Currently Working On
 
-- [ ] Build the main navigation
-- [ ] Add the banner image
-- [ ] Create the initial responsive layout
+- [ ] More Tasks will go here.
 
 ## Next
 
-- [ ] Build dynamic page loading
-- [ ] Add page-transition animations
-- [ ] Create the semiconductor diagram
-- [ ] Add multimedia content
-- [ ] Test the mobile layout
-- [ ] Check keyboard accessibility
+- [ ] Tasks will go here.
 
 ## Completed
 
-- [x] Write the initial content
-- [x] Gather visual assets
-- [x] Create the GitHub repository
-- [x] Connect the local repository to GitHub
+- [x] Assets retrieved, this by using Codex. The assets are all MIT licensed, or free for use.
