@@ -20,10 +20,35 @@ body {
 }
 
 #nav ul li { 
-    padding: 0 0.45rem 0 0.45rem;
+    position: relative;
+    padding: 0 0.5rem 0 0.5rem;
     font-size: 1.3rem;
-    letter-spacing: 0.04rem;
+    letter-spacing: 0.035rem;
+    cursor: pointer;
 }
+
+#nav ul li::after { 
+    content:        "";
+    position:       absolute;
+    left:           0.5rem;
+    right:          0.5rem;
+    bottom:         -0.15rem;
+    height:         2px;
+    background-color: yellow;
+    transform:      scaleX(0);
+    transform-origin: center;
+    transition: transform 0.25s ease;
+}
+
+#nav ul li:hover { 
+    color: yellow;
+}
+
+#nav ul li:hover::after { 
+    transform:scaleX(1);
+}
+
+
 
 #nav { 
     background-color: black;
@@ -61,7 +86,7 @@ body {
                 this will grow our page content to 
                 the bottom of the screen. A very 
                 common CSS trick. */
-    padding: 2.5rem 20rem 2.5rem 20rem;
+    padding: 1.5rem 20rem 2.5rem 20rem;
             }
 
 #page-content p { 
@@ -83,6 +108,7 @@ body {
     border: solid 1px black;
     object-fit: cover;
     object-position: bottom;
+    margin: 0.7rem 0 0.7rem 0;
 }
 
 /* --------------------------------------------------- */
