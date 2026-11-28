@@ -87,6 +87,12 @@
         width: 100%;
     }
 
+    .page-content-row.image-left .page-content-image-container,
+    .page-content-row.image-right .page-content-image-container {
+        margin-right: 0;
+        margin-left: 0;
+    }
+
     #title-over-banner {
         width: calc(100% - 2rem);
         font-size: clamp(1.1rem, 6vw, 1.4rem);
