@@ -5,6 +5,12 @@
 
 /* Navigation bar at the top. */
 
+body { 
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
 #nav ul { 
     list-style: none;
     display: flex;
@@ -29,9 +35,16 @@
     display: flex;
 }
 
+/* This will be our modular part, which will have 
+    an animation we can trigger through javascript: */
+
 #page-content { 
     background-color: lightsalmon;
     display: flex;
+    flex-grow: 1; /* Since body is min-height 100vh, 
+                this will grow our page content to 
+                the bottom of the screen. A very 
+                common CSS trick. */
 }
 
 #footer { 
