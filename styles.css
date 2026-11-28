@@ -61,9 +61,20 @@ body {
 }
 
 #banner { 
+    position: relative;
     height: 200px;
     border-top: solid 1px black;
     border-bottom: solid 1px black;
+}
+
+#banner h1 { 
+    padding: 0 20rem 0 20rem;
+    color: white;
+    -webkit-text-stroke: 0.01rem black;
+    position: absolute;
+    left: 2rem;
+    top: 2rem;
+    font-size: 1.75rem;
 }
 
 #banner img { 
@@ -86,7 +97,7 @@ body {
                 this will grow our page content to 
                 the bottom of the screen. A very 
                 common CSS trick. */
-    padding: 1.5rem 20rem 2.5rem 20rem;
+    padding: 1.5rem 32rem 2.5rem 32rem;
             }
 
 #page-content p { 
@@ -108,7 +119,7 @@ body {
     border: solid 1px black;
     object-fit: cover;
     object-position: bottom;
-    margin: 0.7rem 0 0.7rem 0;
+    margin: 1rem 0 1rem 0;
 }
 
 /* --------------------------------------------------- */
