@@ -1,0 +1,62 @@
+
+/* -------------------------------------------------- */
+
+/* This will be our modular part, which will have 
+    an animation we can trigger through javascript: */
+
+#page-content { 
+        /* background-color: var(--light-background); */
+        background-image: -webkit-linear-gradient(top right, var(--light-background), var(--light-background-b));
+        color: var(--dark-color);
+        display: flex;
+        flex-direction:column;
+        flex-grow: 1; /* Since body is min-height 100vh, 
+                    this will grow our page content to 
+                    the bottom of the screen. A very 
+                    common CSS trick. */
+        padding: 1.5rem 32rem 2.5rem 32rem;
+    }
+
+/* AI actually made a great suggestion here, which was to use
+   'clamp'. What this does is set a minimum, preferred, and maximum
+   value, allowing the padding to scale with the viewport width. */
+#page-content-title {
+    padding-left: clamp(1rem, 6vw, 6rem);
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+#page-content p { 
+    margin: 0.5rem 0 0.5rem 0;
+    text-indent: 2.5rem;
+    line-height: 1.35;
+}
+
+.page-content-row {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.page-content-row p {
+    flex: 1;
+}
+
+.page-content-image-container { 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 40%;
+}
+
+.page-content-image { 
+    width: 275px;
+    height: 175px;
+    border-radius: 1px;
+    border: solid 1px var(--dark-color);
+    object-fit: cover;
+    object-position: bottom;
+    margin: 1rem 0 1rem 0;
+}
+
+/* --------------------------------------------------- */

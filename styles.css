@@ -49,13 +49,21 @@ body {
 }
 
 #nav { 
+
     background-color: var(--dark-background);
+    background-image: linear-gradient(
+        to bottom left,
+        var(--dark-background),
+        var(--dark-background-b)
+    );
+    color: var(--light-color);
+
     display: flex;
     flex-direction:row;
     align-items: center;
     justify-content: center;
     min-height: 4rem;
-    color: var(--light-color);
+
 }
 
 #banner { 
@@ -67,6 +75,9 @@ body {
 
 #title-over-banner { 
     position: absolute;
+    font-family: "Cagliostro", sans-serif;
+    font-weight: 400;
+    font-style: normal;
     color: white;
     -webkit-text-stroke: 0.01rem var(--highlight-color); /* Highlight top
                             and bottom border to banner */
@@ -75,6 +86,26 @@ body {
     font-size: 1.75rem;
     z-index: 2;
     letter-spacing: 0.2rem;
+
+    animation: title-fade-in 1s ease-out both;
+}
+
+@keyframes title-fade-in { 
+    from { 
+        opacity: 0;
+        transform: translateX(-2rem);
+    }
+
+    to { 
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) { 
+    #title-over-banner { 
+        animation: none;
+    }
 }
 
 
@@ -105,56 +136,21 @@ body {
     z-index: 1;
     background: linear-gradient(
         to right,
-        rgba(0,0,0,0.7),
-        rgba(0,0,0,0.3) 65%
+        rgba(0,0,0,0.8),
+        rgba(0,0,0,0.4) 80%
     );
 }
 
 
-/* -------------------------------------------------- */
-
-/* This will be our modular part, which will have 
-    an animation we can trigger through javascript: */
-
-#page-content { 
-        background-color: var(--light-background);
-        color: var(--dark-color);
-        display: flex;
-        flex-direction:column;
-        flex-grow: 1; /* Since body is min-height 100vh, 
-                    this will grow our page content to 
-                    the bottom of the screen. A very 
-                    common CSS trick. */
-        padding: 1.5rem 32rem 2.5rem 32rem;
-    }
-
-#page-content p { 
-    margin: 0.5rem 0 0.5rem 0;
-    text-indent: 1rem;
-}
-
-.page-content-image-container { 
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: center;
-}
-
-.page-content-image { 
-    width: 80%;
-    height: 250px;
-    border-radius: 5px;
-    border: solid 1px black;
-    object-fit: cover;
-    object-position: bottom;
-    margin: 1rem 0 1rem 0;
-}
-
-/* --------------------------------------------------- */
-
 
 #footer { 
     background-color: var(--dark-background);
+    background-image: linear-gradient(
+        to bottom left,
+        var(--dark-background),
+        var(--dark-background-b)
+    );
+    border-top: solid 2px var(--third-color);
     color: white;
     display: flex;
     min-height: 3rem;
