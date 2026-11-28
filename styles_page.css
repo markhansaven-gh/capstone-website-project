@@ -35,8 +35,15 @@
 
 .page-content-row {
     display: flex;
-    flex-direction: row;
     align-items: center;
+}
+
+.page-content-row.image-left {
+    flex-direction: row;
+}
+
+.page-content-row.image-right {
+    flex-direction: row-reverse;
 }
 
 .page-content-row p {
