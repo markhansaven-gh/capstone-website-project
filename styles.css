@@ -34,14 +34,14 @@ body {
     right:          0.5rem;
     bottom:         -0.15rem;
     height:         2px;
-    background-color: yellow;
+    background-color: var(--third-color);
     transform:      scaleX(0);
     transform-origin: center;
     transition: transform 0.25s ease;
 }
 
 #nav ul li:hover { 
-    color: yellow;
+    color: var(--third-color);
 }
 
 #nav ul li:hover::after { 
@@ -49,36 +49,65 @@ body {
 }
 
 #nav { 
-    background-color: black;
+    background-color: var(--dark-background);
     display: flex;
     flex-direction:row;
     align-items: center;
     justify-content: center;
     min-height: 4rem;
-    color: white;
+    color: var(--light-color);
 }
 
 #banner { 
     position: relative;
     height: 200px;
-    border-top: solid 1px black;
-    border-bottom: solid 1px black;
+    border-top: solid 2px var(--third-color);
+    border-bottom: solid 2px var(--third-color);
 }
 
-#banner h1 { 
-    padding: 0 20rem 0 20rem;
-    color: white;
-    -webkit-text-stroke: 0.01rem black;
+#title-over-banner { 
     position: absolute;
-    left: 2rem;
+    color: white;
+    -webkit-text-stroke: 0.01rem var(--highlight-color); /* Highlight top
+                            and bottom border to banner */
+    left: 22rem;
     top: 2rem;
     font-size: 1.75rem;
+    z-index: 2;
+    letter-spacing: 0.2rem;
+}
+
+
+#title-over-banner::after {
+    content: "";
+    position: absolute;
+    left: 11rem;
+    bottom: -0.4rem;
+    width: 65%;
+    height: 2px;
+    background-color: var(--third-color);
 }
 
 #banner img { 
     width: 100%;
     height: 100%;
     object-fit: cover;
+}
+
+/* This with the help of Chat GPT Codex, 
+    I need the banner to have a sort of 
+    'glaze' here, so that the title text
+    shows */
+#banner::after { 
+    content: "";
+    position: absolute; 
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(
+        to right,
+        rgba(0,0,0,0.7),
+        rgba(0,0,0,0.3) 65%
+    );
 }
 
 
@@ -88,15 +117,16 @@ body {
     an animation we can trigger through javascript: */
 
 #page-content { 
-    background-color: lightsalmon;
-    display: flex;
-    flex-direction:column;
-    flex-grow: 1; /* Since body is min-height 100vh, 
-                this will grow our page content to 
-                the bottom of the screen. A very 
-                common CSS trick. */
-    padding: 1.5rem 32rem 2.5rem 32rem;
-            }
+        background-color: var(--light-background);
+        color: var(--dark-color);
+        display: flex;
+        flex-direction:column;
+        flex-grow: 1; /* Since body is min-height 100vh, 
+                    this will grow our page content to 
+                    the bottom of the screen. A very 
+                    common CSS trick. */
+        padding: 1.5rem 32rem 2.5rem 32rem;
+    }
 
 #page-content p { 
     margin: 0.5rem 0 0.5rem 0;
@@ -124,7 +154,7 @@ body {
 
 
 #footer { 
-    background-color: black;
+    background-color: var(--dark-background);
     color: white;
     display: flex;
     min-height: 3rem;
