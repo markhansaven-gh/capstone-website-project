@@ -6,7 +6,9 @@
     <title>Global Awareness - Economic Interdependence</title>
     <link rel="stylesheet" href="styles_colors.css">
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles_nav.css">
     <link rel="stylesheet" href="styles_page.css">
+    <link rel="stylesheet" href="styles_mobile.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=STIX+Two+Math&display=swap" rel="stylesheet">
@@ -15,7 +17,15 @@
 <body>
     
     <div id="nav">
-        <ul>
+        <button 
+            id="hamburger-menu-button"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="nav-list">
+            <span class="hamburger-icon" aria-hidden="true"></span>
+        </button>
+        <ul id="nav-list">
             <li>Welcome</li>
             <li>Global Finance</li>
             <li>Manufacturing and Trade</li>

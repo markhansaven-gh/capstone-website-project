@@ -3,67 +3,12 @@
     padding: 0;
 }
 
-/* Navigation bar at the top. */
-
 body { 
     display: flex;
     flex-direction: column;
     min-height: 100vh;
     font-family: "STIX Two Math", serif;
     font-size: 1.25rem;
-}
-
-#nav ul { 
-    list-style: none;
-    display: flex;
-    flex-direction:row;
-}
-
-#nav ul li { 
-    position: relative;
-    padding: 0 0.5rem 0 0.5rem;
-    font-size: 1.3rem;
-    letter-spacing: 0.035rem;
-    cursor: pointer;
-}
-
-#nav ul li::after { 
-    content:        "";
-    position:       absolute;
-    left:           0.5rem;
-    right:          0.5rem;
-    bottom:         -0.15rem;
-    height:         2px;
-    background-color: var(--third-color);
-    transform:      scaleX(0);
-    transform-origin: center;
-    transition: transform 0.25s ease;
-}
-
-#nav ul li:hover { 
-    color: var(--third-color);
-}
-
-#nav ul li:hover::after { 
-    transform:scaleX(1);
-}
-
-#nav { 
-
-    background-color: var(--dark-background);
-    background-image: linear-gradient(
-        to bottom left,
-        var(--dark-background),
-        var(--dark-background-b)
-    );
-    color: var(--light-color);
-
-    display: flex;
-    flex-direction:row;
-    align-items: center;
-    justify-content: center;
-    min-height: 4rem;
-
 }
 
 #banner { 

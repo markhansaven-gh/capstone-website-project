@@ -1,0 +1,77 @@
+@media (max-width: 30em) { 
+
+    #page-content { 
+        padding: 1rem;
+    }
+
+    #page-content-title {
+        padding-left: clamp(1rem, 6vw, 6rem);
+        font-weight: bold;
+        font-size: 1rem;
+        text-align: center;
+    }
+
+    body {
+        font-size: 1.0rem;
+    }
+
+    #title-over-banner { 
+        display: none;
+    }
+
+    #nav { 
+        justify-content:flex-start;
+        padding: 0 1rem;
+    }
+
+    #nav ul { 
+        display: none;
+    }
+
+    #hamburger-menu-button { 
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        width: 3rem;
+        height: 3rem;
+        padding: 0;
+        
+        color: var(--light-color);
+        background: none;
+        border: none;
+        cursor: pointer;
+    }
+
+    /* This will actually draw out the hamburger
+        icon. */
+    .hamburger-icon,
+    .hamburger-icon::before,
+    .hamburger-icon::after {
+        display: block;
+        width: 1.75rem;
+        height: 2px;
+        background-color: currentColor;
+        border-radius: 2px;
+    }
+
+    .hamburger-icon {
+        position: relative;
+    }
+
+    .hamburger-icon::before,
+    .hamburger-icon::after {
+        content: "";
+        position: absolute;
+        left: 0;
+    }
+
+    .hamburger-icon::before {
+        top: -0.5rem;
+    }
+
+    .hamburger-icon::after {
+        top: 0.5rem;
+    }
+
+}
