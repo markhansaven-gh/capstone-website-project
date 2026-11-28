@@ -2,3 +2,21 @@
     margin: 0;
     padding: 0;
 }
+
+/* Navigation bar at the top. */
+
+#nav { 
+    background-color: lightblue;
+}
+
+#banner { 
+    background-color: lightcyan;
+}
+
+#page-content { 
+    background-color: lightsalmon;
+}
+
+#footer { 
+    background-color: lightskyblue;
+}
