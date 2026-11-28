@@ -19,17 +19,23 @@
     background-color: lightblue;
     display: flex;
     flex-direction:row;
+    align-items: center;
     justify-content: center;
+    min-height: 4rem;
 }
 
 #banner { 
     background-color: lightcyan;
+    display: flex;
 }
 
 #page-content { 
     background-color: lightsalmon;
+    display: flex;
 }
 
 #footer { 
     background-color: lightskyblue;
+    display: flex;
+    min-height: 3rem;
 }
