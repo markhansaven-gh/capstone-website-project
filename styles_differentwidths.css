@@ -111,11 +111,30 @@
 
     #nav {
         justify-content: flex-start;
+        flex-wrap: wrap;
         padding: 0 1rem;
     }
 
     #nav ul {
         display: none;
+    }
+
+    /* JavaScript adds this class when the hamburger button is clicked. */
+    #nav ul.mobile-nav-open {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        padding: 0 0 1rem;
+        text-align: left;
+    }
+
+    #nav ul.mobile-nav-open li {
+        padding: 0;
+    }
+
+    #nav ul.mobile-nav-open a {
+        display: block;
+        padding: 0.5rem;
     }
 
     #hamburger-menu-button {
@@ -159,5 +178,20 @@
 
     .hamburger-icon::after {
         top: 0.5rem;
+    }
+
+    /* Change the three hamburger lines into an X while the menu is open. */
+    #hamburger-menu-button[aria-expanded="true"] .hamburger-icon {
+        background-color: transparent;
+    }
+
+    #hamburger-menu-button[aria-expanded="true"] .hamburger-icon::before {
+        top: 0;
+        transform: rotate(45deg);
+    }
+
+    #hamburger-menu-button[aria-expanded="true"] .hamburger-icon::after {
+        top: 0;
+        transform: rotate(-45deg);
     }
 }

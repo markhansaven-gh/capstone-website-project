@@ -66,4 +66,17 @@ export function readoutContentPage(contentPage) {
 
     }
 
+    // This part is implemented by agentic AI.
+    // What this does is select the page title and each content block,
+    // give each one a slightly longer animation delay, and add the
+    // CSS class that causes them to fade in one after another.
+    const pageSections = pageContent.querySelectorAll(
+        ":scope > #page-content-title, :scope > p, :scope > .page-content-row"
+    );
+
+    pageSections.forEach(function(pageSection, index) {
+        pageSection.style.animationDelay = `${index * 200}ms`;
+        pageSection.classList.add("page-section-fade-in");
+    });
+
 }

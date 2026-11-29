@@ -19,6 +19,11 @@
     cursor: pointer;
 }
 
+#nav ul li a {
+    color: inherit;
+    text-decoration: none;
+}
+
 #nav ul li::after { 
     content:        "";
     position:       absolute;

@@ -76,4 +76,28 @@
     margin: 1rem 0 1rem 0;
 }
 
+/* Animation for contentpage transitions: */
+
+.page-section-fade-in {
+    opacity: 0;
+    animation: page-section-fade-in 0.5s ease forwards;
+}
+
+@keyframes page-section-fade-in {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .page-section-fade-in {
+        opacity: 1;
+        animation: none;
+    }
+}
+
 /* --------------------------------------------------- */
