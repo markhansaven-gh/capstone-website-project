@@ -1,18 +1,27 @@
 export class ContentBlock {
 
-    contentBlockType;
-    paragraphText;
-    imageSrc;
-    imageAltText;
-    videoSrc;
-    videoDescription;
+
+    // A ContentPage is made of up ContentBlocks. 
+    // The ContentBlocks I have right now are: 
+        // Default - Just a paragraph.
+        // ImageToLeft and ImageToRight - a paragraph with an image to the left or right of it.
+        // Screenshot - An image. 
+        // Video - A video.
+
+    // Data
+    contentBlockType;   // Enum (Javascript object in javascript)
+    paragraphText;      // String
+    imageSrc;           // String
+    imageAltText;       // String
+    videoSrc;           // String
+    videoDescription;   // String
 
     static contentBlockType = {
-        Default: "Default",
-        ImageToLeft: "ImageToLeft",
-        ImageToRight: "ImageToRight",
-        Screenshot: "Screenshot",
-        Video: "Video"
+        Default:        "Default",
+        ImageToLeft:    "ImageToLeft",
+        ImageToRight:   "ImageToRight",
+        Screenshot:     "Screenshot",
+        Video:          "Video"
     };
 
     constructor(
@@ -38,11 +47,13 @@ export class ContentBlock {
         this.videoDescription   = videoDescription;
     }
 
-    // - - - - - - - - - - - - - - - 
-
-    //          = ^ . ^ = 
-
-    // - - - - - - - - - - - - - - - 
+    // - - - - - - - - - - - - - - - - - - - - - - - 
+    //            V a l i d a t i o n
+    //       Since we're using javascript, 
+    //   it's important to have validation here, 
+    //   it not being statically typed like 
+    //   typescript.
+    // - - - - - - - - - - - - - - - - - - - - - - - 
 
     validateContentBlockType(contentBlockType) {
         if (

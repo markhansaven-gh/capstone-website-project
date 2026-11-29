@@ -2,8 +2,10 @@ import { ContentBlock } from "./ContentBlock.js";
 
 export class ContentPage {
 
-    title;
-    contentBlocks;
+    
+    // Data
+    title;          // String
+    contentBlocks;  // Array
 
     constructor(title, contentBlocks) {
         this.validateTitle(title);
@@ -14,9 +16,7 @@ export class ContentPage {
     }
 
     // - - - - - - - - - - - - - - - 
-
-    //          = ^ . ^ = 
-
+    //     V a l i d a t i o n
     // - - - - - - - - - - - - - - - 
 
     validateTitle(title) {
