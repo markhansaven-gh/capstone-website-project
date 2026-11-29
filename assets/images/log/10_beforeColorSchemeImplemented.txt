@@ -1,0 +1,13 @@
+So now we're up until the point just before we implement a color scheme, 
+and then we'll place the final touches on the landing page design. 
+
+Up until this point, I have had very little use of AI. I have used the CSS
+skills and knowledge that I've learned throughout the two years I've spent 
+making websites and small projects at HACC. Agentic AI did help me, though, 
+to find and download the royalty free images that would be necessary 
+for the project.
+
+I am going to implement the color scheme, then, without the use of AI. 
+So these are the next steps, implement the color scheme as CSS variables
+into the HTML elements. Before I touch a lick of javascript, I want to 
+make sure I have a final design down.

@@ -1,0 +1,6 @@
+I can start to block out the design from here, before bringing any images
+or content into the website. 
+
+The div with the id of 'page-content' will serve as the part of the website
+that changes on navigation, while the the footer, header, nav and banner 
+divs won't change.

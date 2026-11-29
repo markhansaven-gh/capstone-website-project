@@ -1,0 +1,4 @@
+The very first thing we do, is in VS Code I'm creating two files, an index.html and 
+a styles.css. In VS Code I can use a shortcut by simply typing '!' then presing spacebar. 
+This gives us a very quicks simple scaffolding for the HMTL page. 
+
