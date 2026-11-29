@@ -4,23 +4,38 @@ export class ContentBlock {
     paragraphText;
     imageSrc;
     imageAltText;
+    videoSrc;
+    videoDescription;
 
     static contentBlockType = {
         Default: "Default",
         ImageToLeft: "ImageToLeft",
-        ImageToRight: "ImageToRight"
+        ImageToRight: "ImageToRight",
+        Screenshot: "Screenshot",
+        Video: "Video"
     };
 
-    constructor(contentBlockType, paragraphText, imageSrc, imageAltText) {
+    constructor(
+        contentBlockType,
+        paragraphText,
+        imageSrc,
+        imageAltText,
+        videoSrc,
+        videoDescription
+    ) {
         this.validateContentBlockType(contentBlockType);
         this.validateParagraphText(paragraphText);
         this.validateImageSrc(contentBlockType, imageSrc);
         this.validateImageAltText(contentBlockType, imageAltText);
+        this.validateVideoSrc(contentBlockType, videoSrc);
+        this.validateVideoDescription(contentBlockType, videoDescription);
 
         this.contentBlockType   = contentBlockType;
         this.paragraphText      = paragraphText;
         this.imageSrc           = imageSrc;
         this.imageAltText       = imageAltText;
+        this.videoSrc           = videoSrc;
+        this.videoDescription   = videoDescription;
     }
 
     // - - - - - - - - - - - - - - - 
@@ -33,7 +48,9 @@ export class ContentBlock {
         if (
             contentBlockType !== "Default" &&
             contentBlockType !== "ImageToLeft" &&
-            contentBlockType !== "ImageToRight"
+            contentBlockType !== "ImageToRight" &&
+            contentBlockType !== "Screenshot" &&
+            contentBlockType !== "Video"
         ) {
             throw new Error(
                 `contentBlockType of ${contentBlockType} is invalid!`
@@ -50,7 +67,8 @@ export class ContentBlock {
     validateImageSrc(contentBlockType, imageSrc) {
         if (
             contentBlockType !== ContentBlock.contentBlockType.ImageToLeft &&
-            contentBlockType !== ContentBlock.contentBlockType.ImageToRight
+            contentBlockType !== ContentBlock.contentBlockType.ImageToRight &&
+            contentBlockType !== ContentBlock.contentBlockType.Screenshot
         ) {
             return;
         }
@@ -75,13 +93,49 @@ export class ContentBlock {
     validateImageAltText(contentBlockType, imageAltText) {
         if (
             contentBlockType !== ContentBlock.contentBlockType.ImageToLeft &&
-            contentBlockType !== ContentBlock.contentBlockType.ImageToRight
+            contentBlockType !== ContentBlock.contentBlockType.ImageToRight &&
+            contentBlockType !== ContentBlock.contentBlockType.Screenshot
         ) {
             return;
         }
 
         if (typeof imageAltText !== "string" || imageAltText.trim().length < 1) {
             throw new Error("Image content blocks must have imageAltText!");
+        }
+    }
+
+    validateVideoSrc(contentBlockType, videoSrc) {
+        if (contentBlockType !== ContentBlock.contentBlockType.Video) {
+            return;
+        }
+
+        if (typeof videoSrc !== "string" || videoSrc.length < 1) {
+            throw new Error("Video content blocks must have a videoSrc!");
+        }
+
+        if (!videoSrc.startsWith("assets/images/log/")) {
+            throw new Error("videoSrc must begin with assets/images/log/!");
+        }
+
+        if (videoSrc.includes("../")) {
+            throw new Error("videoSrc cannot leave the assets/images/log folder!");
+        }
+
+        if (!videoSrc.toLowerCase().endsWith(".mp4")) {
+            throw new Error("videoSrc must point to an MP4 video!");
+        }
+    }
+
+    validateVideoDescription(contentBlockType, videoDescription) {
+        if (contentBlockType !== ContentBlock.contentBlockType.Video) {
+            return;
+        }
+
+        if (
+            typeof videoDescription !== "string" ||
+            videoDescription.trim().length < 1
+        ) {
+            throw new Error("Video content blocks must have a videoDescription!");
         }
     }
 

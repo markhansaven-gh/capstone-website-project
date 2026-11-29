@@ -21,10 +21,26 @@ const manufacturingAndTradePage_contentBlockTwo = new ContentBlock(
     between various countries.`
 );
 
+const manufacturingAndTradePage_contentBlockThree = new ContentBlock(
+    ContentBlock.contentBlockType.Default,
+    `International shipping is what connects many of these stages together. Raw materials
+    and unfinished components can cross national borders several times before the completed
+    product reaches the store where it will finally be sold.`
+);
+
+const manufacturingAndTradePage_contentBlockFour = new ContentBlock(
+    ContentBlock.contentBlockType.Default,
+    `This arrangement can make production more efficient, but it also means that a disruption
+    within one country can affect businesses elsewhere. A closed factory or delayed shipment
+    can interrupt the work of companies that depend upon it in another part of the world.`
+);
+
 export const manufacturingAndTradePage = new ContentPage(
     "Manufacturing and Trade",
     [
         manufacturingAndTradePage_contentBlockOne,
-        manufacturingAndTradePage_contentBlockTwo
+        manufacturingAndTradePage_contentBlockTwo,
+        manufacturingAndTradePage_contentBlockThree,
+        manufacturingAndTradePage_contentBlockFour
     ]
 );

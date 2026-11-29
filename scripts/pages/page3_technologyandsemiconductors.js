@@ -23,10 +23,26 @@ const technologyAndSemiconductorsPage_contentBlockTwo = new ContentBlock(
     are produced in Japan.`
 );
 
+const technologyAndSemiconductorsPage_contentBlockThree = new ContentBlock(
+    ContentBlock.contentBlockType.Default,
+    `The development of a single chip can also involve several stages performed in different
+    places. A chip may be designed within the United States, manufactured in Taiwan, and then
+    packaged or installed into an electronic product somewhere else.`
+);
+
+const technologyAndSemiconductorsPage_contentBlockFour = new ContentBlock(
+    ContentBlock.contentBlockType.Default,
+    `Because semiconductor factories are expensive and difficult to build, their production
+    cannot be moved from one country to another quickly. This makes each part of the industry
+    dependent upon the specialized knowledge and equipment available in other countries.`
+);
+
 export const technologyAndSemiconductorsPage = new ContentPage(
     "Technology & Semiconductors",
     [
         technologyAndSemiconductorsPage_contentBlockOne,
-        technologyAndSemiconductorsPage_contentBlockTwo
+        technologyAndSemiconductorsPage_contentBlockTwo,
+        technologyAndSemiconductorsPage_contentBlockThree,
+        technologyAndSemiconductorsPage_contentBlockFour
     ]
 );

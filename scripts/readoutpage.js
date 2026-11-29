@@ -61,6 +61,48 @@ export function readoutContentPage(contentPage) {
                 </div>
                 `;
             break;
+            case ContentBlock.contentBlockType.Screenshot:
+                pageContent.innerHTML += `
+                <section class="creation-log-entry">
+                    <p>
+                        ${contentBlock.paragraphText}
+                    </p>
+
+                    <figure class="creation-log-media-container">
+                        <img
+                            class="creation-log-screenshot"
+                            src="${contentBlock.imageSrc}"
+                            alt="${contentBlock.imageAltText}"
+                            loading="lazy"
+                        >
+                        <figcaption>${contentBlock.imageAltText}</figcaption>
+                    </figure>
+                </section>
+                `;
+            break;
+            case ContentBlock.contentBlockType.Video:
+                pageContent.innerHTML += `
+                <section class="creation-log-entry">
+                    <p>
+                        ${contentBlock.paragraphText}
+                    </p>
+
+                    <figure class="creation-log-media-container">
+                        <video
+                            class="creation-log-video"
+                            controls
+                            preload="metadata"
+                            playsinline
+                            aria-label="${contentBlock.videoDescription}"
+                        >
+                            <source src="${contentBlock.videoSrc}" type="video/mp4">
+                            Your browser does not support HTML5 video.
+                        </video>
+                        <figcaption>${contentBlock.videoDescription}</figcaption>
+                    </figure>
+                </section>
+                `;
+            break;
         }
 
 
@@ -71,7 +113,7 @@ export function readoutContentPage(contentPage) {
     // give each one a slightly longer animation delay, and add the
     // CSS class that causes them to fade in one after another.
     const pageSections = pageContent.querySelectorAll(
-        ":scope > #page-content-title, :scope > p, :scope > .page-content-row"
+        ":scope > #page-content-title, :scope > p, :scope > .page-content-row, :scope > .creation-log-entry"
     );
 
     pageSections.forEach(function(pageSection, index) {

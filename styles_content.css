@@ -76,6 +76,37 @@
     margin: 1rem 0 1rem 0;
 }
 
+/* Screenshot and video blocks used by the Creation Log page. */
+.creation-log-entry {
+    padding: 1.25rem 0;
+    border-bottom: solid 1px var(--third-color);
+}
+
+.creation-log-media-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 1rem;
+}
+
+.creation-log-screenshot,
+.creation-log-video {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 56rem;
+    height: auto;
+    border: solid 1px var(--dark-color);
+    background-color: var(--dark-background);
+}
+
+.creation-log-media-container figcaption {
+    max-width: 56rem;
+    padding-top: 0.5rem;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
 /* Animation for contentpage transitions: */
 
 .page-section-fade-in {
