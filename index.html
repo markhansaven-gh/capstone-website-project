@@ -13,6 +13,12 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=STIX+Two+Math&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Cagliostro&display=swap" rel="stylesheet">
+
+
+    <!-- Our javascript script that has the page content, and manages the 
+        nav menu when on mobile widths -->
+        <script src="scripts/run.js" type="module" defer></script>
+
 </head>
 <body>
     
@@ -26,12 +32,12 @@
             <span class="hamburger-icon" aria-hidden="true"></span>
         </button>
         <ul id="nav-list">
-            <li>Welcome</li>
-            <li>Global Finance</li>
-            <li>Manufacturing and Trade</li>
-            <li>Technology & Semiconductors</li>
-            <li>About This Website</li>
-            <li>Creation Log</li>
+            <li><a href="#nav_0_welcome" data-page-index="0">Welcome</a></li>
+            <li><a href="#nav_1_globalfinance" data-page-index="1">Global Finance</a></li>
+            <li><a href="#nav_2_manufacturingandtrade" data-page-index="2">Manufacturing and Trade</a></li>
+            <li><a href="#nav_3_technologyandsemiconductors" data-page-index="3">Technology & Semiconductors</a></li>
+            <li><a href="#nav_4_aboutthiswebsite" data-page-index="4">About This Website</a></li>
+            <li><a href="#nav_5_creationlog" data-page-index="5">Creation Log</a></li>
         </ul>
     </div>
 
@@ -42,49 +48,8 @@
         <img src="assets/images/images-banner/global-earth-banner.jpg" alt="">
     </div>
 
-    <!-- For now, sample page content! -->
-
     <div id="page-content">
-
-        <div id="page-content-title">
-            Welcome (Title)
-        </div>
-
-        <div class="page-content-row image-left">
-            <div class="page-content-image-container">
-                <img
-                    class="page-content-image"
-                    src="assets/images/images-content/new-york-stock-exchange.jpg"
-                    alt="Map illustrating the global effects of the 2008 financial crisis"
-                >
-            </div>
-
-            <p>
-                Welcome to an informational website that covers the topic of global economic 
-                interdependence, with a particular focus on the relationship between Eastern 
-                and Western economies following the financial crisis of 2008. The purpose of 
-                this website is to examine how different countries have become increasingly 
-                dependent upon one another through international trade.
-            </p>
-        </div>
-
-
-        <p>
-            Although there are considerable political differences 
-            between countries such as the United States and China, their economies remain 
-            closely connected. The production of goods 
-            throughout the world often involves several different countries, each of which 
-            plays a different role in the process.
-        </p>
-
-        <p>
-            This page will demonstrate the skills that I've learned at HACC, by showing that 
-            I am able to create my own simple custom framework for a single-page website, 
-            whose content dynamically changes as the user navigates from one page to another. 
-            Rather than relying upon an existing JavaScript framework, this website will 
-            demonstrate how some of the underlying functionality of these frameworks can be 
-            recreated using HTML, CSS, and JavaScript.
-        </p>
+        <!-- The javascript will readout this... -->
     </div>
 
     <!----------------------------------->
